@@ -1,0 +1,58 @@
+<mvc:View
+    controllerName="demo.xml.xmlcomp.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:custom="demo.xml.xmlcomp.control">
+
+    <App>
+
+        <pages>
+
+            <Page title="XML Composite Example">
+
+                <content>
+
+                    <custom:EmployeeCard
+                        empName="John"
+                        empRole="Developer" />
+
+                    <custom:EmployeeCard
+                        empName="David"
+                        empRole="Architect" />
+
+                </content>
+
+            </Page>
+
+        </pages>
+
+    </App>
+
+</mvc:View>
+
+
+<!-- <mvc:View
+    controllerName="demo.first.firstproject.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="My App">
+        <content>
+        <VBox class="sapUiSmallMargin">
+              <HBox>
+            <Text text="UserName" />
+            <Input placeholder="Enter UserName" id="userNameInput"/>
+        </HBox>
+        
+          <HBox>
+            <Text text="Password" />
+            <Input placeholder="Enter Password" type="Password" id="passwordInput"/>
+        </HBox>
+
+          <HBox>
+            <Button text="Submit" id="submitButton" press="onSubmit"/>
+            <Button text="Cancel" id="cancelButton" press="onCancel" />
+        </HBox>
+    </VBox> 
+        </content>
+    </Page>
+</mvc:View> -->
